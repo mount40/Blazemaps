@@ -1,0 +1,8 @@
+fires.txt
+error_log.txt
+result/
+test_images*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+._*
